@@ -1,26 +1,105 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>My Website</title>
+  <title>Smart Homes</title>
+
+  <!-- makes it work on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <style>
     body {
-      font-family: Arial;
-      text-align: center;
-      background: #f4f4f4;
-      padding: 50px;
-    }
-    h1 {
-      color: #333;
-    }
-    p {
-      color: #666;
-    }
-  </style>
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  /* BACKGROUND IMAGE */
+  background-image: url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c");
+  background-size: cover;
+  background-position: center;
+}.overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  min-height: 100vh;
+}header {
+  text-align: center;
+  color: white;
+  padding: 30px;
+}
+
+.logo {
+  font-size: 40px;
+  font-weight: bold;
+}.homes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.home-card {
+  background: white;
+  margin: 15px;
+  padding: 10px;
+  width: 250px;
+  border-radius: 10px;
+}
+
+.home-card img {
+  width: 100%;
+  border-radius: 10px;
+}.contact {
+  text-align: center;
+  color: white;
+  padding: 30px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #00aaff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}  </style>
 </head>
+
 <body>
+<div class="overlay">
+ <header>
+  <div class="logo">🏡 Smart Home Deals</div>
+  <p>Buy the best smart homes in the future</p>
+</header>
+ <div class="homes">
 
-  <h1>Welcome 👋</h1>
-  <p>This is my first website!</p>
+  <div class="home-card">
+    <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994">
+    <h3>Modern Villa</h3>
+    <p>Smart lights • Security • 3 Bedrooms</p>
+  </div>
 
+  <div class="home-card">
+    <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+    <h3>City Apartment</h3>
+    <p>Voice control • Smart locks</p>
+  </div>
+
+  <div class="home-card">
+    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c">
+    <h3>Luxury House</h3>
+    <p>Full automation • Pool • AI system</p>
+  </div>
+
+</div> 
+  <div class="contact">
+  <h2>Contact Us</h2>
+  <p>Call us to buy your smart home</p>
+
+  <p><strong>📞 +359 88 123 4567</strong></p>
+
+  <button onclick="callUs()">Call Now</button>
+</div>
+<script>
+function callUs() {
+  alert("Call us at +359 88 123 4567");
+}
+</script>
+</div>
 </body>
 </html>
